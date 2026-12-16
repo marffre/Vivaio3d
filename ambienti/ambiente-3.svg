@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <!-- Ambiente 3 — Scrivania con mensola e lampada, luce morbida. Area pianta libera: x 250–550, y 350–850, piano scrivania a y 846. -->
+  <defs>
+    <linearGradient id="a3-parete" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4EFE7"/>
+      <stop offset="1" stop-color="#FAF8F4"/>
+    </linearGradient>
+    <radialGradient id="a3-luce" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFF8EA" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFF8EA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="a3-piano" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D3B089"/>
+      <stop offset="1" stop-color="#C4A078"/>
+    </linearGradient>
+    <radialGradient id="a3-ombra" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6B5236" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#6B5236" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- parete + luce morbida -->
+  <rect width="800" height="1000" fill="url(#a3-parete)"/>
+  <circle cx="470" cy="620" r="330" fill="url(#a3-luce)"/>
+
+  <!-- mensola con oggetti -->
+  <rect x="70" y="250" width="270" height="12" rx="2" fill="#D2B18A"/>
+  <path d="M96 262 L96 284 L112 262 Z" fill="#BE9B72"/>
+  <path d="M314 262 L314 284 L298 262 Z" fill="#BE9B72"/>
+  <rect x="92" y="186" width="16" height="64" rx="1.5" fill="#C9D3BE"/>
+  <rect x="110" y="196" width="14" height="54" rx="1.5" fill="#E2CFB4"/>
+  <rect x="126" y="178" width="18" height="72" rx="1.5" fill="#D9CDB8"/>
+  <rect x="146" y="204" width="12" height="46" rx="1.5" fill="#B9C6AE" transform="rotate(10 152 250)"/>
+  <path d="M206 250 C200 226 206 212 224 208 L236 208 C254 212 260 226 254 250 Z" fill="#EDE4D6"/>
+  <circle cx="300" cy="232" r="18" fill="#E6D9C5"/>
+
+  <!-- quadretto a sinistra -->
+  <rect x="96" y="430" width="110" height="140" rx="2" fill="#E4D9C8"/>
+  <rect x="104" y="438" width="94" height="124" fill="#F8F4EC"/>
+  <path d="M112 550 C130 500 160 486 190 470 L190 550 Z" fill="#D8E0CE"/>
+
+  <!-- scrivania -->
+  <rect x="40" y="846" width="720" height="16" rx="3" fill="url(#a3-piano)"/>
+  <rect x="40" y="862" width="720" height="10" fill="#B8936A"/>
+  <rect x="40" y="872" width="720" height="128" fill="#EEE7DC"/>
+  <rect x="72" y="872" width="16" height="128" fill="#B8936A"/>
+  <rect x="712" y="872" width="16" height="128" fill="#B8936A"/>
+
+  <!-- ombra dove poggia il vaso -->
+  <ellipse cx="400" cy="848" rx="150" ry="9" fill="url(#a3-ombra)"/>
+
+  <!-- tazza a sinistra -->
+  <path d="M112 806 L150 806 L146 846 L116 846 Z" fill="#EFE6D8"/>
+  <path d="M150 816 Q166 818 164 830 Q162 840 148 838" fill="none" stroke="#E2D6C3" stroke-width="5"/>
+  <!-- portamatite -->
+  <rect x="186" y="796" width="30" height="50" rx="4" fill="#DCD0BD"/>
+  <line x1="194" y1="796" x2="188" y2="766" stroke="#A99377" stroke-width="3" stroke-linecap="round"/>
+  <line x1="206" y1="796" x2="212" y2="770" stroke="#C6A880" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- quaderni a destra -->
+  <rect x="580" y="832" width="112" height="14" rx="2" fill="#D6DDCB"/>
+  <rect x="588" y="820" width="100" height="12" rx="2" fill="#EADFCC"/>
+
+  <!-- lampada da scrivania -->
+  <ellipse cx="712" cy="842" rx="34" ry="7" fill="#B9A58A"/>
+  <path d="M712 840 L684 650 L610 590" fill="none" stroke="#A99377" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="684" cy="650" r="6" fill="#A99377"/>
+  <path d="M580 600 L616 566 L640 590 L612 628 Z" fill="#EFE5D4"/>
+</svg>

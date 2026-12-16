@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <!-- Ambiente 1 — Soggiorno: parete chiara, finestra con luce, credenza bassa in legno. Area pianta libera: x 250–550, y 350–850, piano d'appoggio a y 846. -->
+  <defs>
+    <linearGradient id="a1-parete" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F2EDE4"/>
+      <stop offset=".5" stop-color="#FBF9F5"/>
+      <stop offset="1" stop-color="#F0EAE0"/>
+    </linearGradient>
+    <linearGradient id="a1-vetro" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E6EDE6"/>
+      <stop offset="1" stop-color="#F8F7F2"/>
+    </linearGradient>
+    <linearGradient id="a1-luce" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="a1-legno" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9A47C"/>
+      <stop offset="1" stop-color="#B58D64"/>
+    </linearGradient>
+    <radialGradient id="a1-ombra" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6B5236" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#6B5236" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- parete -->
+  <rect width="800" height="1000" fill="url(#a1-parete)"/>
+
+  <!-- pavimento + battiscopa -->
+  <rect y="924" width="800" height="8" fill="#ECE4D7"/>
+  <rect y="932" width="800" height="68" fill="#E4D7C5"/>
+
+  <!-- finestra -->
+  <rect x="36" y="110" width="190" height="520" rx="4" fill="#E9E2D6"/>
+  <rect x="48" y="122" width="166" height="496" fill="url(#a1-vetro)"/>
+  <rect x="129" y="122" width="4" height="496" fill="#E9E2D6"/>
+  <rect x="48" y="366" width="166" height="4" fill="#E9E2D6"/>
+  <path d="M60 600 Q90 560 128 590 Q160 548 204 600 Z" fill="#DCE5D6" opacity=".7"/>
+  <rect x="28" y="628" width="206" height="10" rx="2" fill="#E3DACB"/>
+
+  <!-- fascio di luce dalla finestra -->
+  <polygon points="226,124 226,632 520,924 800,924 800,700 430,150" fill="url(#a1-luce)" opacity=".6"/>
+
+  <!-- quadro a destra -->
+  <rect x="592" y="290" width="148" height="196" rx="2" fill="#E2D7C5"/>
+  <rect x="604" y="302" width="124" height="172" fill="#F6F1E8"/>
+  <circle cx="650" cy="372" r="26" fill="#D7DFCC"/>
+  <path d="M616 452 Q660 400 716 452 Z" fill="#DCC6A6"/>
+
+  <!-- credenza bassa in legno -->
+  <rect x="104" y="846" width="592" height="12" rx="3" fill="#D4B28B"/>
+  <rect x="112" y="858" width="576" height="56" fill="url(#a1-legno)"/>
+  <line x1="304" y1="864" x2="304" y2="908" stroke="#A47C55" stroke-width="2"/>
+  <line x1="496" y1="864" x2="496" y2="908" stroke="#A47C55" stroke-width="2"/>
+  <rect x="196" y="882" width="26" height="4" rx="2" fill="#8F6A45"/>
+  <rect x="387" y="882" width="26" height="4" rx="2" fill="#8F6A45"/>
+  <rect x="578" y="882" width="26" height="4" rx="2" fill="#8F6A45"/>
+  <path d="M132 914 L138 932 L144 932 L142 914 Z" fill="#9C7650"/>
+  <path d="M668 914 L662 932 L656 932 L658 914 Z" fill="#9C7650"/>
+
+  <!-- ombra morbida dove poggia il vaso -->
+  <ellipse cx="400" cy="848" rx="150" ry="9" fill="url(#a1-ombra)"/>
+
+  <!-- libri a sinistra -->
+  <rect x="140" y="830" width="86" height="16" rx="2" fill="#D9CDB8"/>
+  <rect x="146" y="816" width="74" height="14" rx="2" fill="#C5D0BC"/>
+  <rect x="142" y="804" width="80" height="12" rx="2" fill="#E8DCC8"/>
+
+  <!-- vasetto in ceramica a destra -->
+  <path d="M612 846 C600 810 604 784 626 772 L634 772 C656 784 660 810 648 846 Z" fill="#EDE4D6"/>
+  <rect x="622" y="764" width="16" height="10" rx="2" fill="#E3D8C6"/>
+  <path d="M630 764 C628 730 640 706 656 694" stroke="#A9B79B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M630 764 C632 736 618 716 604 708" stroke="#A9B79B" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>
